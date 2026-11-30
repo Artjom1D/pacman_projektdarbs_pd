@@ -68,10 +68,25 @@ Objekti tiks sadalīti dažādās klasēs: spēlētājs, ienaidnieks, boost, mon
 
 Pseidokods
 
-
+void collision(int player_x, int player_y, int obj_x, int obj_y, sting class,int score){
+    if(player_x == obj_x && player_y == obj_y){
+        if(class == "enemy"){
+            gameover();
+        }
+        else if(class == "coin"){
+            score+=10;
+        }
+    }
+}
+*Kods pārbauda, ​​vai sastaptais objekts ir ienaidnieks vai monēta, un pēc tam vai nu izraisa spēles beigas, vai piešķir punktus.*
 
 ## MVP Funckijas
-
+1. Player pārvietošana
+2. Enemy pārvietošanās
+3. Monētu savākšana
+4. Player nevar iet caur sienam , tostarp aiz spēles laukumam
+5. Kad visas monētas savāktas -> Uzvare
+6. Kad sadursme ar ienaidnieku -> Zaudē
 
 ## Pārbaudes plāns
 
