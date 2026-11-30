@@ -29,7 +29,7 @@ Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek
 *Lai sāktu jaunu mēģinājumu, spēlētājam jānospiež "Mēģināt vēlreiz" (**R**), ja spēle ir beigusies. **Esc + nospiediet "Mēģināt vēlreiz"**, ja spēle turpinās un spēlētājs nav miris.*
 
 ### Spēles cikla piemērs
-
+    
 1. Spēle sākas
 2. Spēlētājs skrien cauri labirintam un vāc monētas
 3. Ja spēlētājs savāc visas monētas -- **UZVARA**. / Ja spēlētājs tiek pieķerts (saduroties ar ienaidnieka trāpījuma lodziņu) -- **ZAUDĒ**
@@ -56,3 +56,14 @@ Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek
 ## Spēles ekrāna makets
 
 ![alt text](image.png)
+
+## Īss tehniskais plāns C++
+
+Objekti tiks sadalīti dažādās klasēs: spēlētājs, ienaidnieks, boost, monēta.
+
+- **Rezultāts** - int
+- **Spēlētāja_pozīcija**
+- **Ienaidnieka_pozīcija**
+- **Tile_map** - kartes_augstums un kartes_platums
+
+Pseidokods
