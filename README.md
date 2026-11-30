@@ -1,15 +1,27 @@
 #PAC-MANCHIK
 
-##Author: Artjoms Daškevičs
+##Author: Artjoms Daškevičs *loxnebot*  
 
 ###Iedvesmas spēle ir PAC-MAN no Toru Ivatani ESWATINI 岩谷 徹
+*More info about **PAC-MAN**(https://www.pacman.com/en/).*
 
 
 ##Spēles ideja
 
 PAC-MANCHIK ir labirinta arkādes spēle. 
-**Spēlētāja uzdevums/loma** ir savākt visu naudu labirintā, pirms viņu noķer kolekcionāri. Šī spēle ir paredzēta visu vecumu cilvēkiem.
+**Spēlētāja uzdevums/loma** ir savākt visas monetas labirintā, pirms viņu noķer parādu piedzinēji. Šī spēle ir paredzēta visu vecumu cilvēkiem.
 Idejas, kas saglabātas no oriģinālās spēles:
 * Veidi, kā NPC mijiedarbojas ar spēlētāju. Viņu kustība.
 * Spēles žanrs.
 * Galvenā ideja/mērķis.
+*Oriģinālās spēles funkcijas netiks vienkāršotas*
+
+**Mērķis, noteikumi un spēles cikls**
+
+## Spēlētāja mērķis -- savākt visas monētas, kas ir pieejamas labirintā.
+Punktu iegūšana -- katra monēta dod 15 punktus, katrs *boost* dod 5 punktus.
+
+### Kā var uzvarēt/zaudēt
+Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek piešķirts, ja spēlētājs saduras ar ienaidnieku.
+
+*Lai sāktu jaunu mēģinājumu, spēlētājam jānospiež "Mēģināt vēlreiz" (**R**), ja spēle ir beigusies. **Esc + nospiediet "Mēģināt vēlreiz"**, ja spēle turpinās un spēlētājs nav miris.*
