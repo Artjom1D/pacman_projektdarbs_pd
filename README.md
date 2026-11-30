@@ -2,7 +2,7 @@
 
 ## Author: Artjoms Daškevičs *loxnebot*  
 
-### Iedvesmas spēle ir PAC-MAN no Toru Ivatani ESWATINI 岩谷 徹
+### Iedvesmas spēle ir PAC-MAN no Toru Ivatani  岩谷 徹
 
 *More info about **PAC-MAN**(https://www.pacman.com/en/).*
 
@@ -51,3 +51,8 @@ Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek
 | Player  | Savākt monētas | Sadursme ar monētu -> savāc monētu / Sadursme ar ienaidnieku -> Player nomirst|
 | Ienaidnieki *parādu piedzinēji* | Noķert Player | Sadursme ar Player -> Player nomirst |
 | Monētas | Nav | Sadursme ar Player -> savāc monētu  |
+
+
+## Spēles ekrāna makets
+
+![alt text](image.png)
