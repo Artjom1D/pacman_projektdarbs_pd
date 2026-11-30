@@ -67,3 +67,12 @@ Objekti tiks sadalīti dažādās klasēs: spēlētājs, ienaidnieks, boost, mon
 - **Tile_map** - kartes_augstums un kartes_platums
 
 Pseidokods
+
+
+
+## MVP Funckijas
+
+
+## Pārbaudes plāns
+
+## Avoti
